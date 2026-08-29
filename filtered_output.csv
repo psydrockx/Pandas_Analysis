@@ -1,0 +1,15 @@
+Order_ID,Customer_Name,City,Product,Category,Quantity,Price_Per_Unit,Total_Sales,Payment_Method
+1001,Rahul Sharma,Mumbai,Laptop,Electronics,1,55000,55000,UPI
+1002,Priya Patel,Ahmedabad,Smartphone,Electronics,2,18000,36000,Credit Card
+1004,Sneha Iyer,Bangalore,Tablet,Electronics,1,25000,25000,Debit Card
+1006,Neha Joshi,Hyderabad,Monitor,Electronics,1,12000,12000,Credit Card
+1008,Simran Kaur,Chandigarh,Printer,Electronics,1,9000,9000,Debit Card
+1009,Aditya Singh,Lucknow,Laptop,Electronics,1,62000,62000,UPI
+1011,Vikram Rao,Chennai,Camera,Electronics,1,45000,45000,Cash
+1018,Ishita Roy,Kolkata,Smartphone,Electronics,1,22000,22000,Credit Card
+1019,Raj Malhotra,Noida,Laptop,Electronics,2,58000,116000,Debit Card
+1021,Nidhi Agarwal,Kanpur,Tablet,Electronics,1,27000,27000,UPI
+1022,Varun Shetty,Mangalore,Router,Electronics,2,3000,6000,Credit Card
+1024,Yash Thakur,Bhopal,TV,Electronics,1,48000,48000,UPI
+1028,Manish Gupta,Gurgaon,Laptop,Electronics,1,67000,67000,Debit Card
+1030,Ritesh Pawar,Navi Mumbai,Monitor,Electronics,1,15000,15000,Credit Card
